@@ -38,3 +38,25 @@ With that in mind, Amazing Grace could look like this:
     And grace my fears relieved`
     How precious did that grace appear`
     The hour I first believed`
+
+# Defining Stanzas, Chorus' and Repitions
+
+For defining stanzas, chorus's and repition's, there are generally two ways. First, you can just write every part of the song as it comes, including all the repitions. Second, you can define part names and later recall them. Part definitions work with # and the name of the part behind. Recalls are done by @ and the name of the part behind. Let us say we would like to use "Amazing Grace", but this time with the first stanza repeated after the second one:
+
+    #title: Amazing Grace
+    #author: John Newton
+    #copyright: Public Domain
+    
+    #stanza1
+    Amazing grace, how sweet the sound`
+    That saved a wretch like me`
+    I once was lost, but now I am found`
+    Was blind, but now I see`
+    
+    #stanza2
+    ' T was grace that taught my heart to fear`
+    And grace my fears relieved`
+    How precious did that grace appear`
+    The hour I first believed`
+    
+    @stanza1
