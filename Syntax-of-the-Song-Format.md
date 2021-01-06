@@ -60,3 +60,12 @@ For defining stanzas, chorus's and repition's, there are generally two ways. Fir
     The hour I first believed`
     
     @stanza1
+
+# Defining multiple song Song flows
+
+Sometimes, you would like to not use all stanzas of a song, or you would like to create several song flows in general. This can be done in two ways:
+
+1. Just copy the file to a new one, where you remove, add or change the lyrics according to your wishes and save them to a new file, for example `Amazing Grace [only first stanza].song`
+2. Define additional song flows inside the song-file. The first song flow is always the one "as it comes". Additional ones are added with `song-flow: ` and the part names in their right order:
+
+    #song-flow: stanza1
