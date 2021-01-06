@@ -1,1 +1,1 @@
-Welcome to the cantara wiki!
+Welcome to the Wiki of the Cantara Project! Here you will find some documentations about Cantara. Please use the side bar to move to sub pages.
