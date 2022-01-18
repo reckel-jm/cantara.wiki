@@ -1,5 +1,7 @@
 The Syntax of the Song-Format is very easy and designed to present a lightweight way of saving song lyrics in a text file. It is supposed to enable editing directly from a text editor without any different tools.
 
+**Hint: This song format until now is just partially supported by Cantara 2 RC but will be completely supported in the final Version Cantara 2.**
+
 # General Structure
 Generally, a song file consists of stanzas, seperated by two line breaks. One line break will be treated as a line break inside a verse. For example, an implementation of the song "Amazing Grace" would look like this (save it under _Amazing Grace.song_ to give the song title as well): 
 
@@ -60,6 +62,19 @@ For defining stanzas, chorus's and repition's, there are generally two ways. Fir
     The hour I first believed`
     
     @stanza1
+
+# Adding Chords and music sheets
+
+Cantara soon will have the ability to export songs in a special format for musicians. For that, chords can be added by using **square brackets**. For example:
+
+    A[G]mazing [G7]grace, how [C]sweet the [G]sound`
+    That [Em]saved a [G]wretch like [D]me` [D7]
+    I [G]once was [G7]lost, but [C]now I am [G]found`
+    Was [Em]blind, but [Am]now [D]I [G]see`
+
+If there is a sheet file, it can be also linked within the document. It is recommend to place the file in the same folder:
+
+    #sheet-file: <relative path>
 
 # Defining multiple song Song flows
 
