@@ -1,1 +1,1 @@
-Welcome to the Wiki of the Cantara Project! Here you will find some documentations about Cantara. Please use the side bar to move to sub pages.
+Welcome to the Wiki of the Cantara Project! Here you will find some **developer documentation** about Cantara. Please note that the **user documentation** is located at the webpage: https://www.cantara.app/tutorial/
